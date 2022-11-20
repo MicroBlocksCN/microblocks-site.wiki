@@ -2,7 +2,7 @@
 
 MicroBlocks 的英文维基在[这里](https://wiki.microblocks.fun) , 欢迎大家将感兴趣的条目翻译过来。
 
-- [MicroBlocks 小项目之：拍手控制](https://microblocks.zhubai.love/posts/2100513414257537024)
+- [MicroBlocks 小项目之：拍手控制](https://microblocks.zhubai.love/posts/2100513414257537024) by kwyjibo
 - [如何在 MicroBlocks 中创建代码库 [译]](https://zhuanlan.zhihu.com/p/451548782) by kwyjibo
 - [串行通信是如何工作的？[译]](https://microblocks.zhubai.love/posts/2102144105198170112) by kwyjibo
 
