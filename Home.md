@@ -2,7 +2,8 @@
 
 MicroBlocks 的英文维基在[这里](https://wiki.microblocks.fun) , 欢迎大家将感兴趣的条目翻译过来。
 
-- [如何在 MicroBlocks 中创建代码库 [译]](https://zhuanlan.zhihu.com/p/451548782) by shaoyue
+- [如何在 MicroBlocks 中创建代码库 [译]](https://zhuanlan.zhihu.com/p/451548782) by kwyjibo
+- [串行通信是如何工作的？[译]](https://microblocks.zhubai.love/posts/2102144105198170112) by kwyjibo
 
 ## 视频学习
 - [angilent2](https://space.bilibili.com/174017128)
