@@ -11,6 +11,7 @@ MicroBlocks 的英文维基在[这里](https://wiki.microblocks.fun) , 欢迎大
 
 ## 中文用户
 - [kwyjibo](https://microblocks.zhubai.love/)
+- [阿璇](https://mp.weixin.qq.com/s/RlbqaDYzXIQgo26aJgAwow)
 - [种瓜](https://wwj718.github.io/tags/microblocks/)
 
 ## 阅读更多
