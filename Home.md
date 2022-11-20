@@ -5,6 +5,7 @@ MicroBlocks 的英文维基在[这里](https://wiki.microblocks.fun) , 欢迎大
 - [MicroBlocks 小项目之：拍手控制](https://microblocks.zhubai.love/posts/2100513414257537024) by kwyjibo
 - [MicroBlocks 积木库 (Micro:bit)](https://microblocks.zhubai.love/posts/2094864366574485504) by kwyjibo
 - [MicroBlocks 集成开发工具介绍 - 概览](https://microblocks.zhubai.love/posts/2090543954201436160) by kwyjibo
+- [MicroBlocks 集成开发工具介绍 -- 菜单栏及其说明](https://microblocks.zhubai.love/posts/2092141290720026624) by kwyjibo
 - [MicroBlocks 集成开发工具介绍 - 编写脚本](https://microblocks.zhubai.love/posts/2090775558886801408) by kwyjibo
 - [在 MicroBlocks 中使用 I2C 协议连接 micro:bit 与 Arduino](https://microblocks.zhubai.love/posts/2097763654194851840) by kwyjibo
 - [如何在 MicroBlocks 中创建代码库 [译]](https://zhuanlan.zhihu.com/p/451548782) by kwyjibo
