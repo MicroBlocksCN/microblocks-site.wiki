@@ -4,5 +4,8 @@ MicroBlocks 的英文维基在[这里](https://wiki.microblocks.fun) , 欢迎大
 
 - [如何在 MicroBlocks 中创建代码库 [译]](https://zhuanlan.zhihu.com/p/451548782) by shaoyue
 
+## 视频学习
+- [angilent2](https://space.bilibili.com/174017128)
+
 ## 阅读更多
 - [深入探讨易用自由软件的社会效益：对MicroBlocks团队的采访](https://zhuanlan.zhihu.com/p/450149601)
